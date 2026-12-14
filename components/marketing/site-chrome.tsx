@@ -122,6 +122,8 @@ export function SiteHeader() {
                     Full Name
                     <input
                       className="rounded-xl border border-[#d5decd] bg-white px-3 py-2.5 text-sm text-[#1f3527] outline-none transition focus:border-[#4f9157]"
+                      autoComplete="name"
+                      maxLength={100}
                       name="name"
                       placeholder="Your name"
                       required
@@ -132,7 +134,10 @@ export function SiteHeader() {
                     Phone Number
                     <input
                       className="rounded-xl border border-[#d5decd] bg-white px-3 py-2.5 text-sm text-[#1f3527] outline-none transition focus:border-[#4f9157]"
+                      autoComplete="tel"
+                      maxLength={20}
                       name="phone"
+                      pattern="[0-9+()\s-]{7,20}"
                       placeholder="0113609356"
                       required
                       type="tel"
@@ -144,6 +149,8 @@ export function SiteHeader() {
                   Email Address
                   <input
                     className="rounded-xl border border-[#d5decd] bg-white px-3 py-2.5 text-sm text-[#1f3527] outline-none transition focus:border-[#4f9157]"
+                    autoComplete="email"
+                    maxLength={254}
                     name="email"
                     placeholder="you@example.com"
                     required
@@ -173,6 +180,7 @@ export function SiteHeader() {
                   Message
                   <textarea
                     className="min-h-24 rounded-xl border border-[#d5decd] bg-white px-3 py-2.5 text-sm text-[#1f3527] outline-none transition focus:border-[#4f9157]"
+                    maxLength={2000}
                     name="message"
                     placeholder="Tell us your objective and investment timeline"
                   />
